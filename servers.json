@@ -66,5 +66,13 @@
   {
     "name": "ibmvs",
     "url": "https://ibmvs.kenzcloudx.com"
+  },
+  {
+    "name": "uatnabro",
+    "url": "https://uatnabro.kenzcloudx.com"
+  },
+  {
+    "name": "nabro",
+    "url": "https://nabro.kenzcloudx.com"
   }
 ]
